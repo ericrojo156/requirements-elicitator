@@ -1,0 +1,21 @@
+{
+  "name": "kolebra-elicitator",
+  "productName": "Kolebra Elicitator",
+  "version": "0.1.0",
+  "description": "Kolebra Elicitator: talk a project's requirements through with an agent, and hand them to Kolebra",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "app/main/index.mjs",
+  "scripts": {
+    "start": "node start.mjs"
+  },
+  "builtFrom": "d1d1e5f+changes",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.319",
+    "@anthropic-ai/sdk": "1.6.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "electron": "45.2.3",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
+}
